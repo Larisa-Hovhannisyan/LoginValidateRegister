@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1755549992410,
+    "name": "Test",
+    "age": 20,
+    "email": "test@gmail.com",
+    "password": "1234#AS"
+  },
+  {
+    "id": 1755715999539,
+    "name": "Test",
+    "age": 19,
+    "email": "testt@gmail.com",
+    "password": "123A$",
+    "role": "admin"
+  },
+  {
+    "id": 1755716635791,
+    "name": "Admin",
+    "age": 18,
+    "email": "admin@gmail.com",
+    "password": "123A$",
+    "role": "admin"
+  },
+  {
+    "id": 1755786605210,
+    "name": "John",
+    "age": 25,
+    "email": "john@example.com",
+    "password": "Abc@123",
+    "role": "user"
+  },
+  {
+    "id": 1755786671733,
+    "name": "John",
+    "age": 25,
+    "email": "johnn@example.com",
+    "password": "Abc@123",
+    "role": "admin"
+  }
+]

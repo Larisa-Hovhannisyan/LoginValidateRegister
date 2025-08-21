@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head><title>Register</title></head>
+<body>
+  <h2>Register</h2>
+  <form action="/register" method="POST">
+    <p>Name: <input name="name" required></p>
+    <p>Age: <input type="number" name="age" min="18" max="65" required></p>
+    <p>Email: <input type="email" name="email" required></p>
+    <p>Password: <input type="password" name="password" required></p>
+    <p>Role:
+      <select name="role">
+        <option value="user" selected>User</option>
+        <option value="admin">Admin</option>
+      </select>
+    </p>
+    <button type="submit">Register</button>
+  </form>
+  <p>Have an account? <a href="/login">Login</a></p>
+</body>
+</html>
+
